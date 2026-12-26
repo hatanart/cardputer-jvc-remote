@@ -108,4 +108,9 @@ The signal is a 38 kHz carrier, 8 address bits and 8 command bits, lowest bit fi
 [CC0 1.0](LICENSE): do what you like with it. The font is Daniel Hepper's public domain
 [font8x8](https://github.com/dhepper/font8x8).
 
+The JVC timings are from [IRremoteESP8266](https://github.com/crankyoldgit/IRremoteESP8266), and
+the Cardputer's pins and key order from M5Stack's
+[M5Cardputer](https://github.com/m5stack/M5Cardputer) and
+[M5GFX](https://github.com/m5stack/M5GFX). No code from them is used.
+
 Not made or endorsed by JVC.
